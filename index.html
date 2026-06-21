@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fighting Game</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background: rgb(60, 59, 59);
+      }
+
+      #hud {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+        background: #111;
+        width: 1024px;
+      }
+
+      #player-hud,
+      #enemy-hud {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        width: 40%;
+      }
+
+      #enemy-hud {
+        flex-direction: row-reverse;
+      }
+
+      span {
+        color: white;
+        font-family: Arial;
+        font-weight: bold;
+      }
+
+      .health-bar-bg {
+        flex: 1;
+        height: 20px;
+        background: #333;
+        border: 2px solid #555;
+        border-radius: 4px;
+        overflow: hidden;
+      }
+
+      .health-bar {
+        height: 100%;
+        width: 100%;
+        background: limegreen;
+        transition: width 0.15s ease, background 0.3s;
+      }
+
+      #timer-box {
+        font-size: 28px;
+        color: white;
+        font-family: Arial;
+        font-weight: bold;
+        min-width: 50px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+
+    
+    <div id="hud">
+      <div id="player-hud">
+        <span>Ashima Mam</span>
+        <div class="health-bar-bg">
+          <div class="health-bar" id="player-health"></div>
+        </div>
+      </div>
+
+      <div id="timer-box">0
+        <span id="timer">60</span>
+      </div>
+
+      <div id="enemy-hud">
+        <div class="health-bar-bg">
+          <div class="health-bar" id="enemy-health"></div>
+        </div>
+        <span>shivansh </span>
+      </div>
+    </div>
+
+    <canvas></canvas>
+
+    <script src="index.js"></script>
+  </body>
+</html>
